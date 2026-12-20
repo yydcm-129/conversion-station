@@ -177,7 +177,7 @@ try {
     const zoneHint = await page.evaluate(() => document.querySelector('#fileKindZoneHint')?.textContent || '');
     const targetLabel = await page.evaluate(() => document.querySelector('#fileKindTargetLabel')?.textContent || '');
     check('弹窗说明新版 JSON 无需转换', zoneHint.includes('新版墨韵 JSON') && zoneHint.includes('直接在墨韵导入'), `提示=${zoneHint.slice(0, 60)}`);
-    check('弹窗目标指向成品小说模式', targetLabel.includes('成品小说 → 可编辑小说'), `目标=${targetLabel.slice(0, 50)}`);
+    check('弹窗目标指向成品小说模式', targetLabel.includes('成品小说 / 墨匠 → 墨韵'), `目标=${targetLabel.slice(0, 50)}`);
     await page.click('#fileKindStay');
     await page.waitForTimeout(200);
     check('留在老版迁移模式', await page.evaluate(() => !document.querySelector('#legacyWorkspace').classList.contains('hidden')));

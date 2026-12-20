@@ -1,9 +1,9 @@
 {
   "name": "conversion-station",
-  "version": "0.1.1",
+  "version": "0.1.6",
   "private": true,
   "description": "Bidirectional converter for Moyun novel settings and RP-Hub or Tavern character cards, with chat log to novel conversion",
   "scripts": {
-    "test": "node tests/verify-output.mjs && node tests/chat-parsing-test.mjs && node tests/novel-import-test.mjs && node tests/distill-test.mjs && node tests/legacy-novel-test.mjs"
+    "test": "node tests/verify-output.mjs && node tests/chat-parsing-test.mjs && node tests/novel-import-test.mjs && node tests/novel-transfer-test.mjs && node tests/distill-test.mjs && node tests/legacy-novel-test.mjs"
   }
 }
