@@ -69,8 +69,8 @@ footer a{color:var(--accent);text-decoration:none}
 
 <div class="wrap">
   <div class="hero">
-    <h1>把一切小说资料，<b>搬进墨韵</b></h1>
-    <p class="lead">转换空间站是<b>墨韵（Moyun）小说工作台的配套转换器</b>。导入墨匠完整工程、酒馆角色卡、RP-Hub 聊天记录、成品小说或旧版书库，整理成可以在墨韵里继续创作的书籍。</p>
+    <h1>在<b>墨韵和小说工坊</b>之间搬书</h1>
+    <p class="lead">转换空间站是<b>墨韵（Moyun）小说工作台的配套转换器</b>。导入墨匠完整工程、酒馆角色卡、RP-Hub 聊天记录、成品小说或旧版书库，整理成可以在墨韵里继续创作的书籍。也能将墨韵作品和普通小说导入小说工坊。</p>
     <div class="cta">
       <a class="btn primary" href="./转换空间站.html">立即使用（浏览器直接打开）</a>
       <a class="btn" href="https://github.com/yydcm-129/conversion-station" target="_blank" rel="noopener">查看源码与文档</a>
@@ -79,14 +79,15 @@ footer a{color:var(--accent);text-decoration:none}
       <span class="chip"><b>●</b> 全程本地处理，正文不上传</span>
       <span class="chip">零依赖 · 单文件 HTML</span>
       <span class="chip">Windows / macOS / 手机浏览器通用</span>
-      <span class="chip">5 条测试链 + 8 个端到端探针</span>
+      <span class="chip">7 种转换模式</span>
     </div>
   </div>
 
   <section>
     <h2 class="sec">为什么需要它</h2>
-    <p class="sec-sub">墨韵专注创作本身，而你的素材散落在各种生态里：酒馆的角色卡是 JSON/PNG，RP-Hub 的聊天记录是 JSONL，下载站精校小说是 TXT/EPUB，老版本的旧书还躺在旧数据里。转换空间站只做一件事——<b style="color:var(--text)">把这些格式变成墨韵认识的样子</b>，让"搬书"这一步不丢数据、不费手工。</p>
+    <p class="sec-sub">墨韵专注创作本身，而你的素材散落在各种生态里：酒馆的角色卡是 JSON/PNG，RP-Hub 的聊天记录是 JSONL，下载站精校小说是 TXT/EPUB，老版本的旧书还躺在旧数据里。转换空间站按目标软件的导入格式整理这些文件。</p>
     <div class="grid">
+      <div class="card"><h3><span class="ico">📘</span>墨韵 / 普通小说 → 小说工坊</h3><p>选择墨韵备份、TXT 或 EPUB，核对卷章和分支，下载工程 JSON 后在工坊书架选「导入备份」。</p><a class="tag" href="./转换空间站.html#studio">打开第七模式 →</a></div>
       <div class="card"><h3><span class="ico">🎭</span>角色卡 → 小说设定</h3><p>支持 SillyTavern V1/V2/V3、TavernAI、RP-Hub、RisuAI、Agnai 的 JSON 与 PNG 卡（含世界书上千条目），自动分类筛选后整理为墨韵角色设定与剧情大纲。</p><span class="tag">正向转换 · 可选 AI 精修</span></div>
       <div class="card"><h3><span class="ico">📖</span>聊天记录 → 小说</h3><p>导入 RP-Hub 分支聊天导出，自动剥离思维链、状态栏与 UI 数值块，按回合整理成章节材料，交给你的 AI 写成墨韵格式小说。</p><span class="tag">长文分批 · 系统楼层</span></div>
       <div class="card"><h3><span class="ico">📚</span>成品小说 / 墨匠 → 墨韵</h3><p>在墨匠选择「导出完整工程备份」，就能把卷章、角色、文风、细纲和伏笔一起带到墨韵。也支持 TXT、墨匠 Markdown、EPUB 和墨韵 JSON。</p><span class="tag">本地迁移 · 可选 AI 补充</span></div>
@@ -101,7 +102,7 @@ footer a{color:var(--accent);text-decoration:none}
     <div class="steps">
       <div class="step-card"><h3>导入素材</h3><p>拖入文件，或直接粘贴文本。放错区块会自动识别文件类型并询问是否跳转。</p></div>
       <div class="step-card"><h3>检查与转换</h3><p>本地整理或调用你自己的 AI 接口精修；进度分步可见，随时可停。</p></div>
-      <div class="step-card"><h3>导入墨韵</h3><p>导出墨韵 JSON / TXT / EPUB，在墨韵「导入 JSON」中选入即可继续创作。</p></div>
+      <div class="step-card"><h3>导入书架</h3><p>墨韵选择「导入小说 JSON」，小说工坊选择「导入备份」。</p></div>
     </div>
   </section>
 
@@ -115,6 +116,7 @@ footer a{color:var(--accent);text-decoration:none}
   <section>
     <h2 class="sec">版本时间线</h2>
     <div class="timeline">
+      <div class="tl-item"><span class="v">v0.1.7</span><span class="d">新增独立模式，把墨韵备份和普通小说转换成小说工坊工程。</span></div>
       <div class="tl-item"><span class="v">v0.1.6</span><span class="d">新增墨匠小说工程迁移和缺项提示，修复墨韵 JSON 设定丢失与 TXT 重复分章。</span></div>
       <div class="tl-item"><span class="v">v0.1.5</span><span class="d">第六模式「老版小说 → 新版迁移」：老版 RP-Hub 书库/单书 JSON、导出 TXT 逐本转为新版墨韵 JSON。</span></div>
       <div class="tl-item"><span class="v">v0.1.4</span><span class="d">第五模式「文风样本 → 文风指南」：防复述蒸馏，产出可直接粘贴进墨韵文风设置的 Markdown 指南。</span></div>

@@ -21,9 +21,9 @@ function element(id){
   return elementMap.get(id);
 }
 const state={novel:{chapters:[],title:'',author:''}};
-const names=['safeText','makeId','normalizeNovelTransferCharacter','copyNovelTransferValue','normalizeNovelTransferBook','convertMojanNovelBook','parseNovelTransferJson','parseNovelTransferTxt','parseMojanReadingFile','isNovelHeadingLine','splitNovelText','guessNovelTitleFromText','guessNovelAuthorFromText','collectNovelVolumeBounds','readNovelExtractFields','buildNovelMoyunOutput','novelTransferSummary','activateNovelTransferBook','saveNovelTransferEdits','buildNovelTxtParts'];
+const names=['studioText','studioList','studioVolumes','studioLore','buildStudioBook','safeText','makeId','normalizeNovelTransferCharacter','copyNovelTransferValue','normalizeNovelTransferBook','convertMojanNovelBook','parseNovelTransferJson','parseNovelTransferTxt','parseMojanReadingFile','isNovelHeadingLine','splitNovelText','guessNovelTitleFromText','guessNovelAuthorFromText','collectNovelVolumeBounds','readNovelExtractFields','buildNovelMoyunOutput','novelTransferSummary','activateNovelTransferBook','saveNovelTransferEdits','buildNovelTxtParts'];
 const constants=['novelChapterHeadingPattern','novelVolumeHeadingPattern'].map(name=>script.split(/\r?\n/).find(line=>line.startsWith('    const '+name+'=')));
-const api=new Function('$','state',"const VERSION='v0.1.6';function renderNovelChapters(){}function clearStatus(id){$(id).textContent=''}\n"+constants.join('\n')+'\n'+names.map(name=>extract(script,name)).join('\n')+'\nreturn {'+names.join(',')+'};')(element,state);
+const api=new Function('$','state',"const VERSION='v0.1.7';function renderNovelChapters(){}function clearStatus(id){$(id).textContent=''}\n"+constants.join('\n')+'\n'+names.map(name=>extract(script,name)).join('\n')+'\nreturn {'+names.join(',')+'};')(element,state);
 
 // 合成夹具只包含人为编写的短文本，结构来自墨匠小说页公开的 storage/app/workflow 实现。
 const source={id:'source-book',title:'雨港来信',genre:'悬疑',style:'第三人称有限视角',premise:'调查员在雨港寻找一封信。',rules:['不提前揭示信件来历'],arc:{opening:'收到来信',ending:'查明真相'},volumeOutline:[{title:'远航',goal:'寻找证人'}],pace:'slow',apiKey:'DO_NOT_EXPORT',
@@ -139,6 +139,25 @@ if(fs.existsSync(moyunFile)){
   }
   console.log('PASS 墨韵 v0.0.20 源码读取、校验、合并、正文旧稿、细纲、卷纲、暗线及停用条目');
 }else console.log('SKIP 未提供 MOYUN_SOURCE，未执行外部墨韵源码验证');
+
+// 工坊的导入按钮只接收一本以 volumes 为根目录的工程。书库和敏感配置不进入工程。
+const studio=api.buildStudioBook(nativeBook.books[0]);
+assert.deepEqual(studio.volumes,studio.branches.find(b=>b.id===studio.activeBranchId).volumes);
+assert.equal(studio.volumes[0].chapters[0].content,native.chapters[0].content);
+assert.equal(studio.volumes[0].chapters[0].versions[0].at,1700000000000);
+assert.equal(studio.branches.find(b=>b.isMain).volumes[0].chapters[0].outline,'原细纲');
+assert.equal(studio.style,'原约束');
+assert(studio.lore.some(item=>item.category==='character'&&item.content.includes('友人')));
+assert(!JSON.stringify(studio).includes('NEVER')&&!studio.memoryLibrary&&!studio.books);
+const fromStudio=api.buildStudioBook(book);
+assert.equal(fromStudio.lore.find(row=>row.name===book.characters[1].name).enabled,false);
+assert.equal(fromStudio.volumes[0].chapters[1].content,'');
+assert.equal(fromStudio.volumes[0].chapters[1].outline,'尚未写出的细纲');
+assert.equal(fromStudio.volumes[1].chapters.length,0);
+const gaps=api.buildStudioBook(api.normalizeNovelTransferBook({novel:{title:'跨卷',volumes:[{title:'卷一',startChapter:2,endChapter:3},{title:'卷二',startChapter:3,endChapter:3}]},chapters:['序','甲','乙','尾'].map(content=>({content}))}));
+assert.deepEqual(gaps.volumes.flatMap(v=>v.chapters.map(c=>c.content)),['序','甲','乙','尾']);
+assert.equal(api.buildStudioBook(api.normalizeNovelTransferBook({novel:{title:'仅设定'}})).volumes.length,1);
+console.log('PASS 工坊单书工程、完整正文、独立分支、旧稿、设定集、空章和跨卷边界');
 
 // 用户文件只读核验，任何正文或派生输出都不写入仓库。
 const sampleDir=process.env.NOVEL_SAMPLE_DIR||'';

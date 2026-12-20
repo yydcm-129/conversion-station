@@ -1,6 +1,18 @@
 # 转换空间站
 
-当前版本为 `v0.1.6`。从[墨匠小说工作台](https://wxdt.duckdns.org/studio/#novel)搬书时，建议使用完整工程备份。
+当前版本为 `v0.1.7`。
+
+## 墨韵 / 普通小说 → 小说工坊
+
+1. 打开[第七模式](https://yydcm-129.github.io/conversion-station/转换空间站.html#studio)。墨韵推荐导出「全量备份」JSON。普通小说可直接拖入 TXT 或 EPUB，也支持工坊导出的 Markdown。
+2. 书库先选一本书，检查书名、题材、分卷和正文预览。可选默认打开的分支。下载的工程保留所有分支和完整正文。
+3. 在小说工坊的「书架」点「导入备份」，选择刚下载的 JSON。每个文件是一本书，整个过程无需 AI。
+
+墨韵全量备份可迁移正文、章节摘要、细纲、历史稿、卷纲、人物与关系说明、世界观、伏笔、文风和写作规则。工坊的设定集由所有分支共用，分支大纲和支线伏笔默认停用。接口配置、生成请求、记忆库和书评不随书导出。导入仅正文的文件时，不自动补写角色或设定。TXT 依靠标题分章，未识别到分卷时归入第一卷。EPUB 依照阅读顺序，按正文文档分章。
+
+## 墨匠 → 墨韵
+
+从[墨匠小说工作台](https://wxdt.duckdns.org/studio/#novel)搬书时，建议使用完整工程备份。
 
 1. 在墨匠打开作品，点「导出与转化 → 导出完整工程备份（含大纲与设定集）」。
 2. 打开[转换空间站](https://yydcm-129.github.io/conversion-station/转换空间站.html)，选择「成品小说 / 墨匠 → 墨韵」，导入工程 JSON。
@@ -270,6 +282,7 @@ https://cdn.sta1n.cn/v1
 - `tests/distill-test.mjs`：文风蒸馏函数级测试（蒸馏提示词与参数钳制、防复述校验、分块蒸馏、角色卡判别、聊天样本清洗）。
 - `tests/distill-mode-probe.mjs`：第五模式浏览器端到端探针（自包含夹具服务；粘贴守卫/聊天 JSONL 导入/错放弹窗/蒸馏端到端/.md 下载/删除守卫）。
 - `tests/legacy-novel-test.mjs`：老版小说迁移函数级测试（书库/单书/TXT 判别、老版 TXT 解析、章节字段补齐、书评迁移、新版 validateBookPayload 对齐、密钥不泄露）。
+- `tests/studio-mode-probe.mjs` 为第七模式浏览器测试。安装 `playwright-core` 后执行 `node tests/studio-mode-probe.mjs`。可设置 `CHROME_PATH` 指定浏览器，设置 `STUDIO_SOURCE_ZIP` 指向含 `novel/index.html` 的工坊源码包以实测书架导入。测试只在隔离的浏览器中运行，不写入个人书架。
 - `tests/legacy-mode-probe.mjs`：第六模式浏览器端到端探针（自包含；书库多本导入/导出预览与真实下载/TXT 摘要与角色卡/新版 JSON 与角色卡错放弹窗）。
 - `tests/browser-fixture-server.mjs`：本地静态页面与模拟 Chat Completions 测试服务（含蒸馏假 AI 路由），不含真实密钥。
 - `tests/mobile-ui-probe.mjs` / `tests/mobile-reverse-probe.mjs`：手机窗口尺寸浏览器探针（正向弹窗、触控、布局溢出与反向分类流程），需本地夹具服务。

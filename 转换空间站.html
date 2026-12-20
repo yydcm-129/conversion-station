@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="color-scheme" content="dark">
-  <title>转换空间站 v0.1.6</title>
+  <title>转换空间站 v0.1.7</title>
   <style>
     :root{--bg0:#07111f;--bg1:#091726;--iconPanel:#122740;--tabBg:#0b1b2e;--accentCheck:#43cbed;--panelDeep:#06121f;--textBright:#dceaf8;--stopBg:#5c1f2b;--white:#fff;--stopHoverFg:#ff9bab;--stopHoverBg:#782638;--pillCyan:#77e7ff;--pillGreen:#89f0bd;--pillAmber:#ffd28f;--dropBorder:#4a7598;--statusOk:#c9ffe7;--statusWarn:#ffe4b9;--statusErr:#ffd0d8;--btnBorder:#3b5c7c;--btnBg:#162f49;--btnHover:#69a1ce;--primaryA:#1da8d4;--primaryB:#725ee7;--goodA:#148a62;--goodB:#27ba8a;--dangerFg:#ffd6dc;--hintMuted:#6f8da8;--pillViolet:#c2b7ff;--pillSystem:#ffd479;--noticeFg:#ffd9a0;--noticeStrong:#ffe7bd;--pillReference:#b8c7d7;--pillUi:#ff9aaa;--fieldLabel:#c7d7e7;--inputBorder:#395b7b;--inputBg:#071626;--checkText:#cbd9e7;--previewText:#cde8ff;--modalBorder:#41698d;--modalPanel:#122842;--previewMuted:#d9ebfa;--chipBg:#ccefff;--securityNote:#caffea;--remoteNotice:#ffd5dc;--remoteLink:#8fe6ff;--listBg:#081727;--bg:#07111f;--panel:#0e1d30;--panel2:#122841;--line:#294866;--text:#eef7ff;--muted:#9fb3c8;--cyan:#55d9ff;--violet:#a394ff;--green:#5be7aa;--orange:#ffc16e;--red:#ff7488;--shadow:0 18px 55px rgba(0,0,0,.3);--glowA:rgba(85,217,255,.15);--glowB:rgba(163,148,255,.16);--panelA:rgba(18,40,65,.95);--panelB:rgba(11,25,42,.95);--panelGlass:rgba(4,14,26,.35);--panelGlassSoft:rgba(4,14,26,.28);--panelGlassMid:rgba(4,14,26,.34);--panelGlassDeep:rgba(4,14,26,.45);--metricBg:rgba(5,16,29,.48);--hoverTint:rgba(85,217,255,.06);--hoverTintStrong:rgba(85,217,255,.09);--activeTint:rgba(85,217,255,.1);--selectedTint:rgba(85,217,255,.12);--cyanBorder:rgba(85,217,255,.35);--cyanBorderSoft:rgba(85,217,255,.065);--rowBorder:rgba(41,72,102,.65);--rowBorderStrong:rgba(41,72,102,.8);--stepBarBg:rgba(7,17,31,.88);--badgeBg:rgba(14,29,48,.8);--modalBackdrop:rgba(0,7,15,.76);--focusRing:rgba(85,217,255,.1);--cardViolet:rgba(163,148,255,.08);--cardVioletBorder:rgba(163,148,255,.4);--cardStory:rgba(91,231,170,.08);--cardStoryBorder:rgba(91,231,170,.4);--cardAnalysis:rgba(255,193,110,.055);--cardAnalysisBorder:rgba(255,193,110,.42);--spinTrack:rgba(255,255,255,.35);--cyanEdgeA:rgba(85,217,255,.5);--violetEdge:rgba(163,148,255,.5);--greenEdge:rgba(91,231,170,.5);--orangeEdge:rgba(255,193,110,.6)}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% -10%,var(--glowA),transparent 28%),radial-gradient(circle at 95% 10%,var(--glowB),transparent 25%),linear-gradient(180deg,var(--bg0),var(--bg1) 48%,var(--bg0));color:var(--text);font-family:Inter,"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.6}
@@ -30,16 +30,25 @@
     @media(max-width:700px){.ui-preview-grid{grid-template-columns:1fr}.ui-item-list{max-height:190px}.ui-frame{height:300px}}
     @media(max-width:520px){.app{width:min(100% - 18px,1180px);padding-top:14px}.panel{padding:14px;border-radius:15px}.steps{position:static;grid-template-columns:1fr 1fr}.step{padding:9px}.fields,.filter-row{grid-template-columns:1fr}.field.full{grid-column:auto}.drop{padding:18px;min-height:190px}.toolbar .btn{flex:1 1 42%}.entry{grid-template-columns:auto 1fr}.entry input{margin-top:7px;width:28px;height:28px}.entry .pill{grid-column:2;justify-self:start}.modal{padding:14px}.modal-actions .btn{flex:1}.ui-package-head{flex-direction:column}.classification-row{grid-template-columns:1fr}.api-badge{max-width:150px;overflow:hidden;text-overflow:ellipsis}}
   
-[data-theme="light"]{--bg:#eef4fb;--panel:#ffffff;--panel2:#f2f7fd;--line:#c3d5ea;--text:#16283c;--muted:#5a7188;--cyan:#0a8fc4;--violet:#6f5ce7;--green:#0f9d6c;--orange:#c9832a;--red:#d64560;--shadow:0 18px 55px rgba(30,60,100,.14);--bg0:#eef4fb;--bg1:#e2ecf7;--iconPanel:#dce9f7;--tabBg:#f4f8fd;--accentCheck:#0a8fc4;--panelDeep:#f6fafF;--textBright:#1b3350;--stopBg:#7a2a3a;--white:#ffffff;--stopHoverFg:#5c1f2b;--stopHoverBg:#96374c;--pillCyan:#087fb0;--pillGreen:#0c8a5c;--pillAmber:#b07818;--dropBorder:#7ba0c8;--statusOk:#0a7a4d;--statusWarn:#9a6a12;--statusErr:#b32842;--btnBorder:#8fb2d6;--btnBg:#dce9f7;--btnHover:#3f6d99;--primaryA:#0a8fc4;--primaryB:#6f5ce7;--goodA:#0f8a5e;--goodB:#12986a;--dangerFg:#b32842;--hintMuted:#62798f;--pillViolet:#6a58d9;--pillSystem:#a5761a;--noticeFg:#8a5c10;--noticeStrong:#6f4a0e;--pillReference:#4c6478;--pillUi:#c04a64;--fieldLabel:#3d5a76;--inputBorder:#9db9d8;--inputBg:#ffffff;--checkText:#33506c;--previewText:#1b3a5c;--modalBorder:#7ba3cd;--modalPanel:#f2f7fd;--previewMuted:#3d5a76;--chipBg:#d3ecff;--securityNote:#0a7a4d;--remoteNotice:#b32842;--remoteLink:#0a7fb0;--listBg:#f2f7fd;--glowA:rgba(10,143,196,.09);--glowB:rgba(111,92,231,.08);--panelA:rgba(255,255,255,.96);--panelB:rgba(242,247,253,.96);--panelGlass:rgba(231,240,250,.6);--panelGlassSoft:rgba(231,240,250,.5);--panelGlassMid:rgba(225,236,248,.55);--panelGlassDeep:rgba(220,233,247,.5);--metricBg:rgba(226,236,247,.55);--hoverTint:rgba(10,143,196,.07);--hoverTintStrong:rgba(10,143,196,.1);--activeTint:rgba(10,143,196,.12);--selectedTint:rgba(10,143,196,.13);--cyanBorder:rgba(10,143,196,.35);--cyanBorderSoft:rgba(10,143,196,.22);--rowBorder:rgba(148,178,210,.55);--rowBorderStrong:rgba(148,178,210,.8);--stepBarBg:rgba(244,248,253,.9);--badgeBg:rgba(255,255,255,.8);--modalBackdrop:rgba(30,50,75,.35);--focusRing:rgba(10,143,196,.14);--cardViolet:rgba(111,92,231,.07);--cardVioletBorder:rgba(111,92,231,.35);--cardStory:rgba(15,157,108,.07);--cardStoryBorder:rgba(15,157,108,.35);--cardAnalysis:rgba(201,131,42,.06);--cardAnalysisBorder:rgba(201,131,42,.38);--spinTrack:rgba(22,40,60,.35);--cyanEdgeA:rgba(10,143,196,.55);--violetEdge:rgba(111,92,231,.5);--greenEdge:rgba(15,157,108,.5);--orangeEdge:rgba(201,131,42,.55)}</style>
+[data-theme="light"]{--bg:#eef4fb;--panel:#ffffff;--panel2:#f2f7fd;--line:#c3d5ea;--text:#16283c;--muted:#5a7188;--cyan:#0a8fc4;--violet:#6f5ce7;--green:#0f9d6c;--orange:#c9832a;--red:#d64560;--shadow:0 18px 55px rgba(30,60,100,.14);--bg0:#eef4fb;--bg1:#e2ecf7;--iconPanel:#dce9f7;--tabBg:#f4f8fd;--accentCheck:#0a8fc4;--panelDeep:#f6fafF;--textBright:#1b3350;--stopBg:#7a2a3a;--white:#ffffff;--stopHoverFg:#5c1f2b;--stopHoverBg:#96374c;--pillCyan:#087fb0;--pillGreen:#0c8a5c;--pillAmber:#b07818;--dropBorder:#7ba0c8;--statusOk:#0a7a4d;--statusWarn:#9a6a12;--statusErr:#b32842;--btnBorder:#8fb2d6;--btnBg:#dce9f7;--btnHover:#3f6d99;--primaryA:#0a8fc4;--primaryB:#6f5ce7;--goodA:#0f8a5e;--goodB:#12986a;--dangerFg:#b32842;--hintMuted:#62798f;--pillViolet:#6a58d9;--pillSystem:#a5761a;--noticeFg:#8a5c10;--noticeStrong:#6f4a0e;--pillReference:#4c6478;--pillUi:#c04a64;--fieldLabel:#3d5a76;--inputBorder:#9db9d8;--inputBg:#ffffff;--checkText:#33506c;--previewText:#1b3a5c;--modalBorder:#7ba3cd;--modalPanel:#f2f7fd;--previewMuted:#3d5a76;--chipBg:#d3ecff;--securityNote:#0a7a4d;--remoteNotice:#b32842;--remoteLink:#0a7fb0;--listBg:#f2f7fd;--glowA:rgba(10,143,196,.09);--glowB:rgba(111,92,231,.08);--panelA:rgba(255,255,255,.96);--panelB:rgba(242,247,253,.96);--panelGlass:rgba(231,240,250,.6);--panelGlassSoft:rgba(231,240,250,.5);--panelGlassMid:rgba(225,236,248,.55);--panelGlassDeep:rgba(220,233,247,.5);--metricBg:rgba(226,236,247,.55);--hoverTint:rgba(10,143,196,.07);--hoverTintStrong:rgba(10,143,196,.1);--activeTint:rgba(10,143,196,.12);--selectedTint:rgba(10,143,196,.13);--cyanBorder:rgba(10,143,196,.35);--cyanBorderSoft:rgba(10,143,196,.22);--rowBorder:rgba(148,178,210,.55);--rowBorderStrong:rgba(148,178,210,.8);--stepBarBg:rgba(244,248,253,.9);--badgeBg:rgba(255,255,255,.8);--modalBackdrop:rgba(30,50,75,.35);--focusRing:rgba(10,143,196,.14);--cardViolet:rgba(111,92,231,.07);--cardVioletBorder:rgba(111,92,231,.35);--cardStory:rgba(15,157,108,.07);--cardStoryBorder:rgba(15,157,108,.35);--cardAnalysis:rgba(201,131,42,.06);--cardAnalysisBorder:rgba(201,131,42,.38);--spinTrack:rgba(22,40,60,.35);--cyanEdgeA:rgba(10,143,196,.55);--violetEdge:rgba(111,92,231,.5);--greenEdge:rgba(15,157,108,.5);--orangeEdge:rgba(201,131,42,.55)}
+    #studioWorkspace .panel{display:flex;flex-direction:column;gap:12px;overflow-wrap:anywhere}
+    #studioWorkspace .sub,#studioWorkspace h2{margin:0}
+    #studioWorkspace .drop{min-height:160px}
+    #studioWorkspace select,#studioWorkspace input:not([type=file]){min-width:0;width:100%}
+    #studioWorkspace .field{min-width:0}
+    #studioPreview{white-space:pre-wrap;overflow:auto;max-height:260px;font:inherit;font-size:14px;line-height:1.85;margin:0;padding:12px;border-radius:12px;background:var(--panelGlassDeep);border:1px solid var(--line)}
+    #studioStats{color:var(--cyan);font-weight:700}
+    #studioDownload{align-self:flex-start;max-width:100%;white-space:normal}
+  </style>
 </head>
 <body>
 <main class="app">
   <header class="topbar">
     <div class="brand"><h1>转换<span>空间站</span></h1><p>角色卡与小说设定双向转换；支持多种酒馆卡 JSON/PNG、Moyun JSON/TXT 和本地 UI 包缓存。</p></div>
-    <div class="top-actions"><span class="api-badge" id="apiBadge">API 未配置</span><button class="btn stop-ai hidden" id="stopAi" type="button" aria-label="停止当前 AI 任务">■ 停止 AI</button><button class="icon-btn" id="themeBtn" type="button" aria-label="切换白天/黑夜模式" title="切换白天/黑夜模式">◐</button><button class="icon-btn" id="settingsBtn" type="button" aria-label="设置" title="设置">⚙</button><button class="version-badge-btn" id="versionBadge" type="button" title="点击查看当前对话情况" aria-label="查看当前对话情况">v0.1.6</button></div>
+    <div class="top-actions"><span class="api-badge" id="apiBadge">API 未配置</span><button class="btn stop-ai hidden" id="stopAi" type="button" aria-label="停止当前 AI 任务">■ 停止 AI</button><button class="icon-btn" id="themeBtn" type="button" aria-label="切换白天/黑夜模式" title="切换白天/黑夜模式">◐</button><button class="icon-btn" id="settingsBtn" type="button" aria-label="设置" title="设置">⚙</button><button class="version-badge-btn" id="versionBadge" type="button" title="点击查看当前对话情况" aria-label="查看当前对话情况">v0.1.7</button></div>
   </header>
 
-  <div class="mode-switch" role="tablist" aria-label="转换方向"><button class="mode-btn active" id="forwardModeBtn" type="button" role="tab" aria-selected="true">角色卡 → 小说设定</button><button class="mode-btn" id="reverseModeBtn" type="button" role="tab" aria-selected="false">小说设定 → 角色卡</button><button class="mode-btn" id="chatModeBtn" type="button" role="tab" aria-selected="false">聊天记录 → 小说</button><button class="mode-btn" id="novelModeBtn" type="button" role="tab" aria-selected="false">成品小说 / 墨匠 → 墨韵</button><button class="mode-btn" id="distillModeBtn" type="button" role="tab" aria-selected="false">文风样本 → 文风指南</button><button class="mode-btn" id="legacyModeBtn" type="button" role="tab" aria-selected="false">老版小说 → 新版迁移</button></div>
+  <div class="mode-switch" role="tablist" aria-label="转换方向"><button class="mode-btn active" id="forwardModeBtn" type="button" role="tab" aria-selected="true">角色卡 → 小说设定</button><button class="mode-btn" id="reverseModeBtn" type="button" role="tab" aria-selected="false">小说设定 → 角色卡</button><button class="mode-btn" id="chatModeBtn" type="button" role="tab" aria-selected="false">聊天记录 → 小说</button><button class="mode-btn" id="novelModeBtn" type="button" role="tab" aria-selected="false">成品小说 / 墨匠 → 墨韵</button><button class="mode-btn" id="distillModeBtn" type="button" role="tab" aria-selected="false">文风样本 → 文风指南</button><button class="mode-btn" id="legacyModeBtn" type="button" role="tab" aria-selected="false">老版小说 → 新版迁移</button><button class="mode-btn" id="studioModeBtn" type="button" role="tab" aria-selected="false">墨韵 / 普通小说 → 小说工坊</button></div>
 
   <div id="forwardWorkspace">
 
@@ -272,6 +281,31 @@
     </section>
   </section>
 
+  <section class="reverse-workspace hidden" id="studioWorkspace" aria-label="导出小说工坊工程">
+    <div class="reverse-grid">
+      <article class="panel">
+        <h2>01　选择小说</h2>
+        <p class="sub">墨韵建议选「全量备份」，可以带上角色、卷纲和分支。普通小说可直接选择电子书，按原文分章。全程在本机完成，无需 AI。</p>
+        <div class="drop" id="studioDropZone"><input id="studioFile" type="file" aria-label="选择小说文件" accept=".json,.txt,.epub,.md"><div><div class="drop-icon">📚</div><strong>选择或拖入小说文件</strong><small>墨韵单书 / 书库 JSON · TXT · EPUB · 工坊 Markdown</small></div></div>
+        <div id="studioImportStatus" role="status" class="status"></div>
+        <label class="field hidden" id="studioBookField">选择书库中的一本书<select class="select" id="studioBook"></select></label>
+        <label class="field">书名<input class="input" id="studioTitle" placeholder="读取后可修改" disabled></label>
+        <label class="field">题材<input class="input" id="studioGenre" placeholder="选填，如悬疑、奇幻" disabled></label>
+      </article>
+      <article class="panel">
+        <h2>02　核对目录并导出</h2>
+        <div id="studioStats" aria-live="polite">等待读取书籍</div>
+        <label class="field hidden" id="studioBranchField">打开时的分支（全部分支都会导出）<select class="select" id="studioBranch"></select></label>
+        <label class="field">分卷<select class="select" id="studioVolume" disabled></select></label>
+        <label class="field">章节<select class="select" id="studioChapter" disabled></select></label>
+        <pre id="studioPreview">在这里预览章节开头，下载保留完整正文。</pre>
+        <div id="studioNote" class="tiny"></div>
+        <button id="studioDownload" type="button" class="btn primary" disabled>下载小说工坊工程 JSON</button>
+        <p class="sub">在小说工坊的「书架」选择「导入备份」，打开下载的 JSON。书库请逐本下载。</p>
+        <div class="status" role="status" id="studioExportStatus"></div>
+      </article>
+    </div>
+  </section>
   <section class="reverse-workspace hidden" id="legacyWorkspace" aria-label="老版小说迁移新版墨韵">
     <nav class="steps" aria-label="老版迁移阶段">
       <button class="step active" type="button" data-legacy-step="1"><strong>01 导入</strong>老版数据</button>
@@ -454,7 +488,7 @@
     </section>
   </section>
 
-  <footer class="footer"><span id="footerVersion">v0.1.6</span> · 制作者：yydcm129</footer>
+  <footer class="footer"><span id="footerVersion">v0.1.7</span> · 制作者：yydcm129</footer>
 </main>
 
 <div class="modal-backdrop" id="settingsModal" aria-hidden="true">
@@ -539,9 +573,9 @@
 (() => {
   'use strict';
   try {
-    const VERSION='v0.1.6';
+    const VERSION='v0.1.7';
     const $=id=>document.getElementById(id);
-    const state={file:null,format:'',raw:null,card:null,entries:[],openingInfo:{text:'',kind:'none',reason:'未识别'},sourceTab:'summary',result:null,currentStep:1,output:null,uiPackage:null,storyInfo:{entries:[],totalChars:0},themeInfo:{source:'自动推断',all:[],selected:[]},classificationGroups:[],remoteInfo:{dependent:false,links:[]},entryPreviewQueue:[],entryPreviewPosition:0,uiPreviewIndex:0,mode:'forward',reverse:{file:null,source:null,material:null,entries:[],currentStep:1,card:null,coverBytes:null,coverUrl:'',cachedUi:[]},chat:{file:null,doc:null,branchId:'',floors:[],currentStep:1,result:null,card:null,cardEntries:[],timeline:[],editorIndex:-1,userPersona:{name:'',text:'',source:''},batch:{running:false,plan:[],done:[]}},novel:{file:null,sourceType:'',rawText:'',title:'',author:'',chapters:[],currentStep:1,editorIndex:-1,batch:{running:false,plan:[],done:[]}},distill:{file:null,sampleText:'',sampleKind:'',sampleLabel:'',guides:[],activeGuideId:'',currentStep:1,batch:{running:false,plan:[],done:[]}},legacy:{file:null,sourceKind:'',books:[],activeIndex:-1,currentStep:1}};
+    const state={file:null,format:'',raw:null,card:null,entries:[],openingInfo:{text:'',kind:'none',reason:'未识别'},sourceTab:'summary',result:null,currentStep:1,output:null,uiPackage:null,storyInfo:{entries:[],totalChars:0},themeInfo:{source:'自动推断',all:[],selected:[]},classificationGroups:[],remoteInfo:{dependent:false,links:[]},entryPreviewQueue:[],entryPreviewPosition:0,uiPreviewIndex:0,mode:'forward',reverse:{file:null,source:null,material:null,entries:[],currentStep:1,card:null,coverBytes:null,coverUrl:'',cachedUi:[]},chat:{file:null,doc:null,branchId:'',floors:[],currentStep:1,result:null,card:null,cardEntries:[],timeline:[],editorIndex:-1,userPersona:{name:'',text:'',source:''},batch:{running:false,plan:[],done:[]}},novel:{file:null,sourceType:'',rawText:'',title:'',author:'',chapters:[],currentStep:1,editorIndex:-1,batch:{running:false,plan:[],done:[]}},distill:{file:null,sampleText:'',sampleKind:'',sampleLabel:'',guides:[],activeGuideId:'',currentStep:1,batch:{running:false,plan:[],done:[]}},studio:{books:[],index:0,request:0},legacy:{file:null,sourceKind:'',books:[],activeIndex:-1,currentStep:1}};
     const apiState={connected:false,models:[]};
     const aiRuntime={controller:null,task:'',statusId:'',stopped:false};
     const uiWords=/样式|UI|面板|输出(?:内容)?规范|格式规范|生图|绘图提示|状态锚点|状态栏|美化|正则|regex|HTML|CSS|脚本|模板|协议|容器/i;
@@ -781,8 +815,8 @@
     function cleanNovelHeaderNoise(text){const lines=safeText(text).replace(/^\uFEFF/,'').split('\n');const kept=[];let removed=0,headingSeen=false;for(let index=0;index<lines.length;index++){const line=lines[index],trimmed=line.trim();if(headingSeen){kept.push(line);continue}if(trimmed&&isNovelHeadingLine(line)){headingSeen=true;kept.push(line);continue}if(trimmed&&isNovelNoiseLine(line)&&!isNovelContentLikeLine(line))removed++;else kept.push(line)}return {text:kept.join('\n'),removed}}
     function isNovelContentLikeLine(line){const value=safeText(line).replace(/^\s+|\s+$/g,'');if(value.length<40)return false;if(isNovelNoiseLine(value))return false;if(value.split(/[\u3002！？；]/).filter(Boolean).length>=2)return true;return false}
     function splitNovelByLength(chapters,target){const output=[];for(const chapter of chapters){const length=chapter.content.replace(/\s/g,'').length;if(length<=target*1.6){output.push(chapter);continue}let start=0,count=1;while(start<chapter.content.length){const slice=chapter.content.slice(start,start+target*1.35),cut=slice.lastIndexOf('\n');const block=cut>target*.5?slice.slice(0,cut):slice;output.push({title:chapter.title+(length>target?'（'+(count)+'）':''),content:block.trim()});start+=block.length;count++}}return output.map((chapter,index)=>({...chapter,title:chapter.title||'第'+(index+1)+'章'}))}
-    function htmlDocumentToParagraphs(htmlText){const doc=new DOMParser().parseFromString(htmlText,'text/html');doc.querySelectorAll('script,style,nav').forEach(node=>node.remove());const title=doc.querySelector('h1,h2,h3')?.textContent||'';const paragraphs=[...doc.querySelectorAll('p,div,blockquote,li')].map(node=>node.textContent).map(safeText).filter(Boolean);return {title,paragraphs}}
-    async function parseEpubNovel(bytes,fileName){const entries=await unzipEntries(bytes);if(!entries.size)throw new Error('EPUB 内没有可读取的文件');let opfPath='';const container=entries.get('META-INF/container.xml');if(container){const containerText=new TextDecoder().decode(container),match=containerText.match(/full-path="([^"]+)"/i);if(match)opfPath=match[1]}if(!opfPath){for(const name of entries.keys())if(name.toLowerCase().endsWith('.opf')){opfPath=name;break}}if(!opfPath)throw new Error('EPUB 中没有找到 content.opf（容器描述文件）');const opfEntry=entries.get(opfPath);if(!opfEntry)throw new Error('EPUB 中的 content.opf 不存在：'+opfPath);const opfDoc=new DOMParser().parseFromString(new TextDecoder().decode(opfEntry),'text/html');const baseDir=opfPath.includes('/')?opfPath.slice(0,opfPath.lastIndexOf('/')+1):'';const titleNode=opfDoc.querySelector('title,dc\\:title'),title=titleNode?.textContent||fileName.replace(/\.epub$/i,'');const manifest=[...opfDoc.querySelectorAll('item')].map(item=>({id:item.getAttribute('id')||'',href:item.getAttribute('href')||'',type:item.getAttribute('media-type')||''})),spineRefs=[...opfDoc.querySelectorAll('itemref')].map(ref=>ref.getAttribute('idref')||''),manifestById=new Map(manifest.map(item=>[item.id,item]));const docItems=spineRefs.map(id=>manifestById.get(id)).filter(item=>item&&(item.type.includes('xhtml')||item.type.includes('html')||item.type.includes('xml'))).map(item=>({...item,resolved:baseDir+item.href.split('/').map(segment=>segment).join('/')}));const chapters=[];for(const item of docItems){const entry=entries.get(item.resolved);if(!entry)continue;const {title:heading,paragraphs}=htmlDocumentToParagraphs(new TextDecoder().decode(entry));if(!paragraphs.length)continue;chapters.push({title:heading||'第'+(chapters.length+1)+'章',content:paragraphs.join('\n')})}if(!chapters.length)throw new Error('EPUB 脊架（spine）中没有可读取的正文文档');return {sourceType:'EPUB',fileName,title,chapters}}
+    function htmlDocumentToParagraphs(htmlText){const doc=new DOMParser().parseFromString(htmlText,'text/html');doc.querySelectorAll('script,style,nav').forEach(node=>node.remove());const title=doc.querySelector('h1,h2,h3')?.textContent||'';doc.querySelector('h1,h2,h3')?.remove();for(const br of doc.querySelectorAll('br'))br.replaceWith('\n');for(const block of doc.querySelectorAll('p,div,blockquote,li,section'))block.append('\n');const paragraphs=doc.body.textContent.split('\n').map(safeText).filter(Boolean);return {title,paragraphs}}
+    async function parseEpubNovel(bytes,fileName){const entries=await unzipEntries(bytes);if(!entries.size)throw new Error('EPUB 内没有可读取的文件');let opfPath='';const container=entries.get('META-INF/container.xml');if(container){const containerText=new TextDecoder().decode(container),match=containerText.match(/full-path="([^"]+)"/i);if(match)opfPath=match[1]}if(!opfPath){for(const name of entries.keys())if(name.toLowerCase().endsWith('.opf')){opfPath=name;break}}if(!opfPath)throw new Error('EPUB 中没有找到 content.opf（容器描述文件）');const opfEntry=entries.get(opfPath);if(!opfEntry)throw new Error('EPUB 中的 content.opf 不存在：'+opfPath);const opfDoc=new DOMParser().parseFromString(new TextDecoder().decode(opfEntry),'application/xml');const baseDir=opfPath.includes('/')?opfPath.slice(0,opfPath.lastIndexOf('/')+1):'';const titleNode=opfDoc.getElementsByTagNameNS('*','title')[0],title=titleNode?.textContent||fileName.replace(/\.epub$/i,'');const manifest=[...opfDoc.querySelectorAll('item')].map(item=>({id:item.getAttribute('id')||'',href:item.getAttribute('href')||'',type:item.getAttribute('media-type')||''})),spineRefs=[...opfDoc.querySelectorAll('itemref')].map(ref=>ref.getAttribute('idref')||''),manifestById=new Map(manifest.map(item=>[item.id,item]));const docItems=spineRefs.map(id=>manifestById.get(id)).filter(item=>item&&(item.type.includes('xhtml')||item.type.includes('html')||item.type.includes('xml'))).map(item=>({...item,resolved:decodeURIComponent(new URL(item.href,'https://epub.local/'+baseDir).pathname.slice(1))}));const chapters=[];for(const item of docItems){const entry=entries.get(item.resolved);if(!entry)continue;const {title:heading,paragraphs}=htmlDocumentToParagraphs(new TextDecoder().decode(entry));if(!paragraphs.length)continue;chapters.push({title:heading||'第'+(chapters.length+1)+'章',content:paragraphs.join('\n')})}if(!chapters.length)throw new Error('EPUB 脊架（spine）中没有可读取的正文文档');return {sourceType:'EPUB',fileName,title,chapters}}
     // 墨匠的两个阅读格式共用卷顺序。TXT 以两个空行分章，标题可以没有章节编号。
     function parseMojanReadingFile(text,fileName,markdown){
       const clean=String(text).replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trim();
@@ -992,6 +1026,31 @@
       state.novel.transferBooks[state.novel.transferIndex]=buildNovelMoyunOutput();
     }
 
+    async function readNovelSource(file,forStudio=false){
+      const lower=file.name.toLowerCase();
+      let parsed,rawText='',cleanedLines=0;
+      if(lower.endsWith('.json')){
+        const raw=JSON.parse(await file.text());
+        if(forStudio&&Array.isArray(raw?.volumes)&&!raw.novel&&!raw.chapters)throw new Error('这份文件已经是工坊工程，可在小说工坊书架直接导入备份');
+        parsed=parseNovelTransferJson(raw,file.name);
+      }
+      else if(lower.endsWith('.epub')){
+        const source=await parseEpubNovel(new Uint8Array(await file.arrayBuffer()),file.name);
+        parsed={sourceType:'EPUB',books:[normalizeNovelTransferBook({novel:{title:source.title},chapters:source.chapters},file.name)],activeIndex:0};
+      }else{
+        const text=await decodeFileBytes(file),markdown=lower.endsWith('.md');
+        let book=parseMojanReadingFile(text,file.name,markdown);
+        if(!book){
+          if(markdown)throw new Error('未找到墨匠 Markdown 的书名和卷标题，请使用工程备份 JSON 或普通 TXT');
+          rawText=text;
+          if(!forStudio){const noise=cleanNovelHeaderNoise(text);cleanedLines=noise.removed;rawText=noise.text}
+          book=parseNovelTransferTxt(rawText,file.name);
+          if(forStudio)book.fromPlainText=true;
+        }
+        parsed={sourceType:markdown?'Markdown':'TXT',books:[book],activeIndex:0};
+      }
+      return {parsed,rawText,cleanedLines};
+    }
     async function importNovelFile(file){
       clearStatus('novelImportStatus');if(!file)return;
       const lower=file.name.toLowerCase();
@@ -1000,21 +1059,7 @@
       if(await offerFileKindRedirect(file,'novel'))return;
       setStatus('novelImportStatus','正在读取 '+file.name+'…','warn');
       try{
-        let parsed,rawText='',cleanedLines=0;
-        if(lower.endsWith('.json'))parsed=parseNovelTransferJson(JSON.parse(await file.text()),file.name);
-        else if(lower.endsWith('.epub')){
-          const source=await parseEpubNovel(new Uint8Array(await file.arrayBuffer()),file.name);
-          parsed={sourceType:'EPUB',books:[normalizeNovelTransferBook({novel:{title:source.title},chapters:source.chapters},file.name)],activeIndex:0};
-        }else{
-          const text=await decodeFileBytes(file),markdown=lower.endsWith('.md');
-          let book=parseMojanReadingFile(text,file.name,markdown);
-          if(!book){
-            if(markdown)throw new Error('未找到墨匠 Markdown 的书名和卷标题，请使用工程备份 JSON 或普通 TXT');
-            const noise=cleanNovelHeaderNoise(text);cleanedLines=noise.removed;rawText=noise.text;
-            book=parseNovelTransferTxt(rawText,file.name);
-          }
-          parsed={sourceType:markdown?'Markdown':'TXT',books:[book],activeIndex:0};
-        }
+        const {parsed,rawText,cleanedLines}=await readNovelSource(file);
         state.novel.file=file;state.novel.sourceType=parsed.sourceType;state.novel.rawText=rawText;
         state.novel.transferBooks=parsed.books;state.novel.transferBook=null;
         const select=$('novelTransferBook');select.textContent='';
@@ -1027,9 +1072,9 @@
     }
     function guessNovelTitleFromText(text){const head=safeText(text).split('\n').map(safeText).filter(Boolean).slice(0,12);for(const line of head){const match=line.match(/^(?:书名|小说名|作品名)[：:]\s*(.{1,60})$/);if(match)return match[1].trim()}const explicitLine=head.find(line=>/^《.{1,60}》/.test(line));if(explicitLine){const explicit=explicitLine.match(/^《(.{1,60}?)》/);if(explicit)return explicit[1].trim()}return ''}
     function guessNovelAuthorFromText(text){const head=safeText(text).split('\n').map(safeText).filter(Boolean).slice(0,12);for(const line of head){const inline=line.match(/^《.{1,60}?》(?:\s*(?:作者|著)[：:]?\s*)([^\s，。；,;()（）〔〕【】]{1,24})$/);if(inline)return inline[1].trim()}for(const line of head){const match=line.match(/^(?:作者|原著|著者)[：:]\s*([^\s，。；,;()（）〔〕【】]{1,24})\s*(?:著|著。?$|$)/);if(match)return match[1].replace(/著$/,'').trim()}for(const line of head){const match=line.match(/^[^\s，。；,;]{1,24}\s+著$/);if(match&&!/《|作者|校对|整理/.test(line))return match[0].replace(/\s+著$/,'').trim()}return ''}
-    async function detectFileKind(file){const lower=safeText(file?.name).toLowerCase();if(!file)return {kind:'unknown',confidence:0,reason:'没有文件'};if(lower.endsWith('.png'))return {kind:'character-card',confidence:1,reason:'PNG 图片（角色卡或普通图片）'};if(lower.endsWith('.md'))return {kind:'novel',confidence:.6,reason:'Markdown 文档'};if(lower.endsWith('.epub'))return {kind:'novel',confidence:1,reason:'EPUB 电子书'};if(lower.endsWith('.jsonl')){const head=(await readFileHead(file,4096)).trim();if(head.includes('rp-hub-branch-chat')||head.includes('"role"'))return {kind:'chat',confidence:.95,reason:'JSONL 聊天导出（含 rp-hub-branch-chat 或 role 字段）'};return {kind:'chat',confidence:.6,reason:'JSONL 文件'}}if(lower.endsWith('.json')){let parsed=null;try{parsed=JSON.parse(await file.text())}catch{return {kind:'unknown',confidence:0,reason:'JSON 无法解析'}}if(parsed&&typeof parsed==='object'){if(parsed.type==='rp-hub-branch-chat'||Array.isArray(parsed.branches)||parsed._type==='rp_hub_chat')return {kind:'chat',confidence:.9,reason:'JSON 是 RP-Hub 分支聊天结构'};if(Array.isArray(parsed.volumes)&&!parsed.novel&&!parsed.chapters)return {kind:'novel',confidence:.9,reason:'墨匠分卷工程 JSON'};if(parsed._type==='moyun_character_card_conversion'||parsed.novel||Array.isArray(parsed.chapters)||Array.isArray(parsed.books))return {kind:'moyun-json',confidence:.9,reason:'JSON 是 Moyun 小说/书库结构'};if(parsed.spec==='chara_card_v2'||parsed.spec==='chara_card_v3'||parsed.chara||parsed.ccv3||parsed.data?.card||parsed.character||parsed.description||parsed.personality||parsed.first_mes||parsed.world_book||parsed.character_book)return {kind:'character-card',confidence:.9,reason:'JSON 是酒馆角色卡结构'}}return {kind:'unknown',confidence:.2,reason:'JSON 结构未识别'}}if(lower.endsWith('.txt')){const head=await readFileHead(file,16384),lines=head.split('\n').map(safeText).filter(Boolean);let jsonLines=0,headingLines=0,roleMarks=0;for(const line of lines.slice(0,200)){if(line.startsWith('{')&&line.endsWith('}')){try{JSON.parse(line);jsonLines++}catch{}}if(isNovelHeadingLine(line))headingLines++;if(/^【(?:玩家|AI|系统|旁白)】/.test(line)||/"(?:role|name)"\s*:/.test(line))roleMarks++}const total=Math.max(lines.length,1);if(jsonLines>=2&&jsonLines/total>.5)return {kind:'chat',confidence:.9,reason:'多数行是单行 JSON（聊天楼层格式）'};if(roleMarks>=2&&jsonLines===0)return {kind:'chat',confidence:.7,reason:'发现【玩家/AI/系统】楼层标记'};if(headingLines>=1)return {kind:'novel',confidence:.85,reason:'发现章节标题行（'+headingLines+' 个）'};if(jsonLines>=1&&jsonLines[0]!==undefined&&total<=3)return {kind:'chat',confidence:.6,reason:'少量 JSON 行，疑似聊天导出'};return {kind:'unknown',confidence:.2,reason:'纯文本，未发现强结构特征'}}return {kind:'unknown',confidence:0,reason:'未知扩展名'}}
-    async function offerFileKindRedirect(file,zone){if(!file)return false;try{const kindInfo=await detectFileKind(file);let suggestion='';if(zone==='novel'){if(kindInfo.kind==='chat')suggestion='chat';else if(kindInfo.kind==='character-card')suggestion='forward'}else if(zone==='chat'){if(kindInfo.kind==='novel')suggestion='novel';else if(kindInfo.kind==='moyun-json')suggestion='novel';else if(kindInfo.kind==='character-card'&&safeText(file.name).toLowerCase().endsWith('.json')&&!state.chat.card)suggestion='forward'}else if(zone==='forward'||zone==='chat-card'){if(['moyun-json','novel'].includes(kindInfo.kind))suggestion='novel';else if(kindInfo.kind==='chat')suggestion='chat'}else if(zone==='distill'){if(kindInfo.kind==='character-card')suggestion='forward';else if(kindInfo.kind==='moyun-json')suggestion='novel'}else if(zone==='legacy'){if(kindInfo.kind==='character-card')suggestion='forward';else if(kindInfo.kind==='moyun-json'||kindInfo.kind==='novel')suggestion='novel';else if(kindInfo.kind==='chat')suggestion='chat'}if(!suggestion)return false;const labels={chat:'“聊天记录 → 小说”',novel:'“成品小说 / 墨匠 → 墨韵”',forward:'“角色卡 → 小说设定”'};const reasons={chat:'这份文件看起来是聊天记录（'+kindInfo.reason+'），不是'+(zone==='forward'||zone==='chat-card'?'角色卡':'成品小说')+'。',novel:'这份文件看起来是小说文本（'+kindInfo.reason+'），不是'+(zone==='forward'||zone==='chat-card'?'角色卡':'聊天记录')+'。',forward:'这份文件看起来是酒馆角色卡（'+kindInfo.reason+'）。'};if(zone==='distill'){reasons.forward='这份文件是酒馆角色卡（'+kindInfo.reason+'）：角色定义不是正文，无法蒸馏文风。';reasons.novel='这份文件是 Moyun 小说 JSON（'+kindInfo.reason+'）；文风蒸馏不解析该结构，请先在“成品小说”模式导入并另存 TXT 后再作为样本。'}if(zone==='legacy'){reasons.novel='这份文件是'+(kindInfo.kind==='moyun-json'?'新版墨韵 JSON':'小说文本')+'（'+kindInfo.reason+'），不是老版 RP-Hub 小说数据；'+(kindInfo.kind==='moyun-json'?'新版墨韵 JSON 可直接在墨韵导入，无需转换。':'请在“成品小说 / 墨匠 → 墨韵”模式导入。')}$('fileKindZoneHint').textContent=reasons[suggestion];$('fileKindTargetLabel').textContent='是否跳转到 '+labels[suggestion]+' 模式重新导入？';$('fileKindConfirm').onclick=()=>{setModalOpen('fileKindConfirmModal',false);const target=suggestion;if(target==='chat'){setConversionMode('chat');importChatFile(file)}else if(target==='novel'){setConversionMode('novel');importNovelFile(file)}else if(target==='forward'){setConversionMode('forward');importFile(file)}};setModalOpen('fileKindConfirmModal',true);return true}catch{return false}}
-    const novelVolumeHeadingPattern=/^第\s*[0-9〇零一二三四五六七八九十百千万两]+\s*卷(?=\s|$|[\u4e00-\u9fff])/;
+    async function detectFileKind(file){const lower=safeText(file?.name).toLowerCase();if(!file)return {kind:'unknown',confidence:0,reason:'没有文件'};if(lower.endsWith('.png'))return {kind:'character-card',confidence:1,reason:'PNG 图片（角色卡或普通图片）'};if(lower.endsWith('.md'))return {kind:'novel',confidence:.6,reason:'Markdown 文档'};if(lower.endsWith('.epub'))return {kind:'novel',confidence:1,reason:'EPUB 电子书'};if(lower.endsWith('.jsonl')){const head=(await readFileHead(file,4096)).trim();if(head.includes('rp-hub-branch-chat')||head.includes('"role"'))return {kind:'chat',confidence:.95,reason:'JSONL 聊天导出（含 rp-hub-branch-chat 或 role 字段）'};return {kind:'chat',confidence:.6,reason:'JSONL 文件'}}if(lower.endsWith('.json')){let parsed=null;try{parsed=JSON.parse(await file.text())}catch{return {kind:'unknown',confidence:0,reason:'JSON 无法解析'}}if(parsed&&typeof parsed==='object'){if(parsed.type==='rp-hub-branch-chat'||(Array.isArray(parsed.branches)&&!Array.isArray(parsed.volumes))||parsed._type==='rp_hub_chat')return {kind:'chat',confidence:.9,reason:'JSON 是 RP-Hub 分支聊天结构'};if(Array.isArray(parsed.volumes)&&!parsed.novel&&!parsed.chapters)return {kind:'novel',confidence:.9,reason:'墨匠分卷工程 JSON'};if(parsed._type==='moyun_character_card_conversion'||parsed.novel||Array.isArray(parsed.chapters)||Array.isArray(parsed.books))return {kind:'moyun-json',confidence:.9,reason:'JSON 是 Moyun 小说/书库结构'};if(parsed.spec==='chara_card_v2'||parsed.spec==='chara_card_v3'||parsed.chara||parsed.ccv3||parsed.data?.card||parsed.character||parsed.description||parsed.personality||parsed.first_mes||parsed.world_book||parsed.character_book)return {kind:'character-card',confidence:.9,reason:'JSON 是酒馆角色卡结构'}}return {kind:'unknown',confidence:.2,reason:'JSON 结构未识别'}}if(lower.endsWith('.txt')){const head=await readFileHead(file,16384),lines=head.split('\n').map(safeText).filter(Boolean);let jsonLines=0,headingLines=0,roleMarks=0;for(const line of lines.slice(0,200)){if(line.startsWith('{')&&line.endsWith('}')){try{JSON.parse(line);jsonLines++}catch{}}if(isNovelHeadingLine(line))headingLines++;if(/^【(?:玩家|AI|系统|旁白)】/.test(line)||/"(?:role|name)"\s*:/.test(line))roleMarks++}const total=Math.max(lines.length,1);if(jsonLines>=2&&jsonLines/total>.5)return {kind:'chat',confidence:.9,reason:'多数行是单行 JSON（聊天楼层格式）'};if(roleMarks>=2&&jsonLines===0)return {kind:'chat',confidence:.7,reason:'发现【玩家/AI/系统】楼层标记'};if(headingLines>=1)return {kind:'novel',confidence:.85,reason:'发现章节标题行（'+headingLines+' 个）'};if(jsonLines>=1&&jsonLines[0]!==undefined&&total<=3)return {kind:'chat',confidence:.6,reason:'少量 JSON 行，疑似聊天导出'};return {kind:'unknown',confidence:.2,reason:'纯文本，未发现强结构特征'}}return {kind:'unknown',confidence:0,reason:'未知扩展名'}}
+    async function offerFileKindRedirect(file,zone){if(!file)return false;try{const kindInfo=await detectFileKind(file);let suggestion='';if(zone==='novel'||zone==='studio'){if(kindInfo.kind==='chat')suggestion='chat';else if(kindInfo.kind==='character-card')suggestion='forward'}else if(zone==='chat'){if(kindInfo.kind==='novel')suggestion='novel';else if(kindInfo.kind==='moyun-json')suggestion='novel';else if(kindInfo.kind==='character-card'&&safeText(file.name).toLowerCase().endsWith('.json')&&!state.chat.card)suggestion='forward'}else if(zone==='forward'||zone==='chat-card'){if(['moyun-json','novel'].includes(kindInfo.kind))suggestion='novel';else if(kindInfo.kind==='chat')suggestion='chat'}else if(zone==='distill'){if(kindInfo.kind==='character-card')suggestion='forward';else if(kindInfo.kind==='moyun-json')suggestion='novel'}else if(zone==='legacy'){if(kindInfo.kind==='character-card')suggestion='forward';else if(kindInfo.kind==='moyun-json'||kindInfo.kind==='novel')suggestion='novel';else if(kindInfo.kind==='chat')suggestion='chat'}if(!suggestion)return false;const labels={chat:'“聊天记录 → 小说”',novel:'“成品小说 / 墨匠 → 墨韵”',forward:'“角色卡 → 小说设定”'};const reasons={chat:'这份文件看起来是聊天记录（'+kindInfo.reason+'），不是'+(zone==='forward'||zone==='chat-card'?'角色卡':'成品小说')+'。',novel:'这份文件看起来是小说文本（'+kindInfo.reason+'），不是'+(zone==='forward'||zone==='chat-card'?'角色卡':'聊天记录')+'。',forward:'这份文件看起来是酒馆角色卡（'+kindInfo.reason+'）。'};if(zone==='distill'){reasons.forward='这份文件是酒馆角色卡（'+kindInfo.reason+'）：角色定义不是正文，无法蒸馏文风。';reasons.novel='这份文件是 Moyun 小说 JSON（'+kindInfo.reason+'）；文风蒸馏不解析该结构，请先在“成品小说”模式导入并另存 TXT 后再作为样本。'}if(zone==='legacy'){reasons.novel='这份文件是'+(kindInfo.kind==='moyun-json'?'新版墨韵 JSON':'小说文本')+'（'+kindInfo.reason+'），不是老版 RP-Hub 小说数据；'+(kindInfo.kind==='moyun-json'?'新版墨韵 JSON 可直接在墨韵导入，无需转换。':'请在“成品小说 / 墨匠 → 墨韵”模式导入。')}$('fileKindZoneHint').textContent=reasons[suggestion];$('fileKindTargetLabel').textContent='是否跳转到 '+labels[suggestion]+' 模式重新导入？';$('fileKindConfirm').onclick=()=>{setModalOpen('fileKindConfirmModal',false);const target=suggestion;if(target==='chat'){setConversionMode('chat');importChatFile(file)}else if(target==='novel'){setConversionMode('novel');importNovelFile(file)}else if(target==='forward'){setConversionMode('forward');importFile(file)}};setModalOpen('fileKindConfirmModal',true);return true}catch{return false}}
+    const novelVolumeHeadingPattern=/^第\s*[0-9〇零一二三四五六七八九十百千万两]+\s*卷(?=\s|$|[：:·—-]|[\u4e00-\u9fff])/;
     function collectNovelVolumeBounds(chapters){const bounds=[];chapters.forEach((chapter,index)=>{const value=safeText(chapter.title).replace(/\s+/g,' ').trim();if(!novelVolumeHeadingPattern.test(value)||value.length>40)return;bounds.push({title:value,startChapter:index+1,endChapter:index+1})});for(let index=0;index<bounds.length-1;index++)bounds[index].endChapter=bounds[index+1].startChapter-1;if(bounds.length)bounds[bounds.length-1].endChapter=chapters.length;return bounds.map((bound,index)=>({id:'volume_'+(index+1),title:bound.title,startChapter:Math.max(1,bound.startChapter),endChapter:Math.max(bound.startChapter,bound.endChapter),summary:''}))}
     function showNovelStage(number){state.novel.currentStep=number;document.querySelectorAll('#novelWorkspace [data-novel-stage]').forEach(stage=>stage.classList.toggle('active',Number(stage.dataset.novelStage)===number));document.querySelectorAll('#novelWorkspace [data-novel-step]').forEach(step=>{const value=Number(step.dataset.novelStep);step.classList.toggle('active',value===number);step.classList.toggle('done',value<number&&!!state.novel.transferBook)});window.scrollTo({top:0,behavior:'smooth'})}
     function handleNovelResplit(){const mode=$('novelChapterSplit').value;if(mode==='keep')return;if(!state.novel.rawText){setStatus('novelChapterStatus','TXT 原文未缓存（EPUB / JSON 来源不支持重新切分），请重新导入文件。','warn');$('novelChapterSplit').value='keep';return}const base=parseNovelTransferTxt(state.novel.rawText).chapters;const chapters=mode==='auto'?base:splitNovelByLength(base,Number(mode.replace('every','')));if(!chapters.length){setStatus('novelChapterStatus','重新切分后没有章节。','err');return}state.novel.chapters=chapters.map((chapter,index)=>({id:index,title:chapter.title,content:chapter.content,edited:false}));state.novel.transferBook={...state.novel.transferBook,novel:{...state.novel.transferBook.novel,volumes:collectNovelVolumeBounds(chapters)}};renderNovelChapters();setStatus('novelChapterStatus','已按「'+(mode==='auto'?'标题模式':'约 '+mode.replace('every','')+' 字')+'」重新切分为 '+chapters.length+' 章；此操作会覆盖之前的章节编辑。','ok');$('novelChapterSplit').value='keep'}
@@ -1162,7 +1207,172 @@
     function exportChatPreset(){try{const preset={_type:'conversion_station_chat_preset',presetVersion:1,_conversionStationVersion:VERSION,name:(state.chat.doc?.characterName||'自定义预设'),requirements:safeText($('chatRequirements').value),turnSize:$('chatTurnSize').value,keepMode:$('chatKeepMode').value,exportDate:new Date().toISOString()};downloadBlobFile(new Blob([JSON.stringify(preset,null,2)],{type:'application/json;charset=utf-8'}),(preset.name||'预设').replace(/[\\/:*?"<>|]/g,'_')+'_聊天转换预设.json');setStatus('chatPresetStatus','预设 JSON 已导出，可分享给其他人。','ok')}catch(error){setStatus('chatPresetStatus','导出失败：'+error.message,'err')}}
     async function importChatPreset(file){try{const parsed=JSON.parse(await file.text());if(parsed?._type!=='conversion_station_chat_preset')throw new Error('不是转换空间站聊天预设 JSON（缺少 _type 标记）');$('chatRequirements').value=safeText(parsed.requirements);if(parsed.turnSize&&$('chatTurnSize').querySelector('option[value="'+parsed.turnSize+'"]'))$('chatTurnSize').value=parsed.turnSize;if(parsed.keepMode&&$('chatKeepMode').querySelector('option[value="'+parsed.keepMode+'"]'))$('chatKeepMode').value=parsed.keepMode;refreshChatMaterial();setStatus('chatPresetStatus','已导入预设「'+(parsed.name||'未命名')+'」。','ok')}catch(error){setStatus('chatPresetStatus','导入失败：'+error.message,'err')}}
 
-    function setConversionMode(mode){state.mode=mode==='reverse'?'reverse':mode==='chat'?'chat':mode==='novel'?'novel':mode==='distill'?'distill':mode==='legacy'?'legacy':'forward';const reverse=state.mode==='reverse',chat=state.mode==='chat',novel=state.mode==='novel',distill=state.mode==='distill',legacy=state.mode==='legacy';$('forwardWorkspace').classList.toggle('hidden',reverse||chat||novel||distill||legacy);$('reverseWorkspace').classList.toggle('hidden',!reverse);$('chatWorkspace').classList.toggle('hidden',!chat);$('novelWorkspace').classList.toggle('hidden',!novel);$('distillWorkspace').classList.toggle('hidden',!distill);$('legacyWorkspace').classList.toggle('hidden',!legacy);$('forwardModeBtn').classList.toggle('active',!reverse&&!chat&&!novel&&!distill&&!legacy);$('reverseModeBtn').classList.toggle('active',reverse);$('chatModeBtn').classList.toggle('active',chat);$('novelModeBtn').classList.toggle('active',novel);$('distillModeBtn').classList.toggle('active',distill);$('legacyModeBtn').classList.toggle('active',legacy);$('forwardModeBtn').setAttribute('aria-selected',String(!reverse&&!chat&&!novel&&!distill&&!legacy));$('reverseModeBtn').setAttribute('aria-selected',String(reverse));$('chatModeBtn').setAttribute('aria-selected',String(chat));$('novelModeBtn').setAttribute('aria-selected',String(novel));$('distillModeBtn').setAttribute('aria-selected',String(distill));$('legacyModeBtn').setAttribute('aria-selected',String(legacy));if(reverse)loadCachedUiPackages();if(chat)refreshChatMaterial();if(novel)renderNovelChapters();if(distill)renderDistillGuides();if(legacy)renderLegacyBooks();window.scrollTo({top:0,behavior:'smooth'})}
+    // 小说工坊按卷保存章节，各分支都有独立的卷和正文。只组装目标支持的字段。
+    function studioText(...parts){return [...new Set(parts.filter(x=>typeof x==='string'&&x.trim()).map(safeText))].join('\n')}
+    function studioList(value){return Array.isArray(value)?value.filter(Boolean):[]}
+    function studioVolumes(book,branch,plan,now){
+      const main=branch.id==='main',rows=book.chapters.filter(ch=>ch.branchId===branch.id);
+      const outlines=studioList(plan.chapterOutlines??(main?book.chapterOutlines:[]));
+      const byNumber=new Map(outlines.map((row,i)=>[Number(row.chapterNo)||i+1,row]));
+      const numbers=[...new Set([...rows.map((_,i)=>i+1),...byNumber.keys()].filter(n=>Number.isSafeInteger(n)&&n>0))].sort((a,b)=>a-b);
+      const ranges=studioList(plan.volumes??book.novel.volumes).map((v,i)=>({start:Number(v.startChapter)||i+1,end:Number(v.endChapter)||Infinity,
+        volume:{id:makeId('vol'),title:safeText(v.title)||'第'+(i+1)+'卷',plan:{goal:studioText(v.summary,v.writingRequirement,v.bridge,v.actualSummary,v.actualOutline),events:[]},chapters:[]}})).sort((a,b)=>a.start-b.start);
+      const volumes=[];
+      let index=-1,gap=null;
+      for(const n of numbers){
+        while(index+1<ranges.length&&ranges[index+1].start<=n){volumes.push(ranges[++index].volume);gap=null}
+        if(index<0||n>ranges[index].end){
+          if(!gap){gap={id:makeId('vol'),title:ranges.length?'未分卷 · 第'+n+'章起':'第一卷',chapters:[]};volumes.push(gap)}
+        }
+        const ch=rows[n-1],outline=byNumber.get(n);
+        if(!ch&&!studioText(outline?.title,outline?.content))continue;
+        if(book.fromPlainText&&ranges[index]?.start===n&&!ch?.content&&ch?.title===volumes.at(-1).title)continue;
+        const versions=studioList(ch?.versions).filter(v=>typeof v.content==='string').map(v=>({label:safeText(v.title)||'墨韵旧稿',at:Number(v.savedAt)||now,content:v.content,summary:safeText(v.summary)})).sort((a,b)=>b.at-a.at);
+        volumes.at(-1).chapters.push({id:makeId('ch'),title:ch?.title||safeText(outline?.title)||'第'+n+'章',content:ch?.content??'',summary:ch?.summary||'',outline:safeText(outline?.content),versions,updatedAt:Number(ch?.updatedAt||ch?.createdAt)||now});
+      }
+      while(++index<ranges.length)volumes.push(ranges[index].volume);
+      if(!volumes.length)volumes.push({id:makeId('vol'),title:'第一卷',chapters:[]});
+      return volumes;
+    }
+    function studioLore(book,plans){
+      const lore=[],{world={},context={}}=book.storyBible||{};
+      const names=new Map(book.characters.map(c=>[c.id,c.name]));
+      function add(category,name,content,tags='',enabled=true,extra={}){
+        lore.push({id:makeId('lore'),category,name:safeText(name)||'未命名设定',content,tags,enabled,...extra});
+      }
+      for(const c of book.characters){
+        const profile=c.profile||{},relations=c.relationships.filter(Boolean).map(r=>studioText(r.targetName||names.get(r.targetId),r.type,r.description,r.attitude,r.changeReason).replaceAll('\n',' · '));
+        const content=studioText(c.desc,c.storyRole,profile.publicGoal,profile.realNeed,profile.innerConflict,profile.fear,profile.secret,profile.realm,profile.powerLevel,c.speakingStyle,...c.exampleDialogues,...relations,c.characterPrompt);
+        add('character',c.name,content,c.personalityTags.filter(t=>typeof t==='string').join('、'),!studioList(context.excludedCharacterIds).includes(c.id)&&c.conversionSource?.enabled!==false,{state:safeText(profile.currentState)});
+      }
+      if(book.novel.worldView)add('world','世界观',book.novel.worldView);
+      for(const e of studioList(world.entries)){
+        const enabled=e.status!=='archived'&&e.contextPolicy!=='never'&&!studioList(context.excludedEntryIds).includes(e.id);
+        const plot=e.fields?.sourceCategory==='plot';
+        add(plot?'plot':'world',e.name,studioText(e.summary,e.details,e.content),studioList(e.tags).join('、'),enabled,plot?{status:safeText(e.fields.sourceStatus)}:{});
+      }
+      for(const e of studioList(world.events))add('world',e.title,studioText(e.timeText,e.cause,e.result,e.note),'时间线',e.contextPolicy!=='never'&&e.status!=='archived');
+      // 工坊的设定集全书共用，分支专属暗线保留来源标注，避免在另一条线自动生效。
+      for(const {branch,plan} of plans){
+        const main=branch.id==='main',label=plans.length>1?safeText(branch.name)||branch.id:'';
+        if(label&&plan.outline)add('world',label+' · 大纲',safeText(plan.outline),'分支大纲',false);
+        for(const row of studioList(plan.foreshadowMatrix??(main?book.foreshadowMatrix:[]))){
+          const name=safeText(row.tag||row.name);if(!name)continue;
+          const status=['回收','已回收','resolved'].includes(row.status)?'resolved':/待回收|due/.test(row.status||row.note)?'due':'planted';
+          const meta={status,plantedIn:safeText(row.setupChapter),resolvedIn:safeText(row.resolvedChapter)};
+          const existing=lore.find(item=>item.category==='plot'&&item.name===name);
+          if(existing&&main){Object.assign(existing,meta);continue}
+          const content=studioText(row.note,row.upgradeChapter&&'推进章节 '+row.upgradeChapter,row.payoffChapter&&'计划回收 '+row.payoffChapter);
+          add('plot',name,content,label,(!label||main)&&row.status!=='断线',meta);
+        }
+      }
+      return lore;
+    }
+    function buildStudioBook(book){
+      const now=Date.now(),novel=book.novel,project=book.storyBible?.project||{};
+      const plans=book.branchList.map(branch=>({branch,plan:book.branchData?.[branch.id]||{}}));
+      const branches=plans.map(({branch,plan})=>({id:makeId('br'),name:safeText(branch.name)||'主线',isMain:branch.id==='main',createdAt:Number(branch.createdAt)||now,updatedAt:now,volumes:studioVolumes(book,branch,plan,now)}));
+      for(const branch of branches)branch.lastChapterId=branch.volumes.find(v=>v.chapters.length)?.chapters[0].id||'';
+      const ids=new Map(plans.map(({branch},i)=>[branch.id,branches[i].id]));
+      plans.forEach(({branch},i)=>{
+        const parent=branch.parentId||branch.parentBranchId;
+        if(!ids.has(parent))return;
+        const b=branches[i];b.parentBranchId=ids.get(parent);
+        const fork=branch.forkIndex??book.chapters.filter(ch=>ch.branchId===parent).findIndex(ch=>ch.id===branch.forkChapterId);
+        const ch=b.volumes.flatMap(v=>v.chapters)[fork];
+        if(ch){b.forkChapterId=ch.id;b.forkChapterTitle=ch.title;b.forkVolumeId=b.volumes.find(v=>v.chapters.includes(ch)).id}
+      });
+      const active=branches.find(b=>b.id===ids.get(book.activeBranchId))||branches[0];
+      const styles=studioList(book.writingStyles),selected=new Set(studioList(book.activeStyleIds));
+      if(!selected.size&&book.currentWritingStyleId)selected.add(book.currentWritingStyleId);
+      const style=studioText(project.toneNotes,...styles.filter(s=>s.enabled!==false&&selected.has(s.id)).map(s=>s.prompt));
+      const arc=novel.conversionSource?.arc||{},main=book.branchData?.main;
+      const result={id:makeId('book'),title:novel.title,author:novel.author,genre:novel.theme,style,
+        premise:studioText(novel.synopsis,project.premise,main?.outline??novel.outline),
+        arc:{conflict:studioText(project.coreConflict,arc.conflict),growth:safeText(arc.growth),turns:safeText(arc.turns),ending:safeText(arc.ending)},
+        rules:studioText(project.narrativeRules,novel.negativePrompt&&'避免 '+novel.negativePrompt).split('\n').filter(Boolean),
+        lore:studioLore(book,plans),volumes:active.volumes,createdAt:now,updatedAt:now};
+      if(branches.length>1){result.branches=branches;result.activeBranchId=active.id}
+      if(typeof book.coverImage==='string'&&/^data:image\/(?:png|jpe?g|gif|webp);base64,[a-z0-9+/=\s]+$/i.test(book.coverImage))result.cover=book.coverImage;
+      return result;
+    }
+    function studioOptions(id,labels,index=0){
+      const select=$(id);select.replaceChildren(...labels.map((label,i)=>new Option(label,String(i))));
+      select.disabled=!labels.length;select.selectedIndex=labels.length?Math.max(index,0):-1;
+    }
+    function currentStudioBook(){return state.studio.books[state.studio.index]}
+    function showStudioChapter(){
+      const vol=currentStudioBook().volumes[$('studioVolume').selectedIndex],chapter=vol.chapters[$('studioChapter').selectedIndex];
+      const text=chapter?.content||chapter?.outline||vol.plan?.goal||'';
+      $('studioPreview').textContent=(chapter?.content?'':chapter?'本章暂无正文。\n':'本卷暂无章节。\n')+text.slice(0,900)+(text.length>900?'\n…（仅预览开头，下载保留全文）':'');
+    }
+    function showStudioVolume(){
+      const volume=currentStudioBook().volumes[$('studioVolume').selectedIndex];
+      studioOptions('studioChapter',volume.chapters.map(ch=>ch.title));showStudioChapter();
+    }
+    function showStudioBranch(){
+      const book=currentStudioBook(),branch=book.branches?.[$('studioBranch').selectedIndex];
+      if(branch){book.activeBranchId=branch.id;book.volumes=branch.volumes}
+      const chapters=book.volumes.flatMap(v=>v.chapters),words=chapters.reduce((n,ch)=>n+ch.content.replace(/\s/g,'').length,0);
+      $('studioStats').textContent=[book.volumes.length+' 卷',chapters.length+' 章',words.toLocaleString()+' 字',book.lore.length+' 条设定'].join(' · ');
+      $('studioNote').textContent=[!book.lore.length?'原文件没有角色或世界设定，导出时不会自动编写。':'',!words?'当前分支没有正文，可导入工坊后继续写作。':'',branch?'各分支共用工坊设定集。分支大纲和支线伏笔默认停用，可在工坊按需开启。':''].filter(Boolean).join(' ');
+      studioOptions('studioVolume',book.volumes.map(v=>v.title+' · '+v.chapters.length+' 章'),book.volumes.findIndex(v=>v.chapters.length));
+      showStudioVolume();clearStatus('studioExportStatus');
+    }
+    function showStudioBook(){
+      state.studio.index=$('studioBook').selectedIndex;
+      const book=currentStudioBook(),branches=book.branches||[];
+      $('studioTitle').value=book.title;$('studioGenre').value=book.genre;
+      $('studioBranchField').classList.toggle('hidden',branches.length<2);
+      studioOptions('studioBranch',branches.map(b=>b.name),branches.findIndex(b=>b.id===book.activeBranchId));
+      $('studioDownload').disabled=!book.title;showStudioBranch();
+    }
+    async function importStudioFile(file){
+      if(!file)return;
+      const studio=state.studio,request=++studio.request;
+      studio.books=[];
+      for(const id of ['studioTitle','studioGenre','studioVolume','studioChapter']){$(id).value='';$(id).disabled=true}
+      for(const id of ['studioBookField','studioBranchField'])$(id).classList.add('hidden');
+      $('studioDownload').disabled=true;clearStatus('studioExportStatus');
+      $('studioStats').textContent='等待读取书籍';$('studioPreview').textContent='';$('studioNote').textContent='';
+      setStatus('studioImportStatus','正在读取 '+file.name+'…','warn');
+      try{
+        const redirected=await offerFileKindRedirect(file,'studio');
+        if(request!==studio.request)return;
+        if(redirected){clearStatus('studioImportStatus');return}
+        if(!/\.(?:txt|epub|md|json)$/i.test(file.name))throw new Error('请选择墨韵 JSON、TXT、EPUB 或工坊 Markdown');
+        const {parsed}=await readNovelSource(file,true);
+        if(request!==studio.request)return;
+        studio.books=parsed.books.map(buildStudioBook);
+        studioOptions('studioBook',studio.books.map((book,i)=>(i+1)+' · '+book.title),parsed.activeIndex);
+        $('studioBookField').classList.toggle('hidden',studio.books.length<2);
+        $('studioTitle').disabled=false;$('studioGenre').disabled=false;showStudioBook();
+        setStatus('studioImportStatus',parsed.sourceType+' · '+studio.books.length+' 本 · '+file.name,'ok');
+      }catch(error){if(request===studio.request)setStatus('studioImportStatus','读取失败，'+error.message,'err')}
+    }
+    function downloadStudioBook(){
+      const book=currentStudioBook();if(!book?.title)return;
+      try{
+        const name=safeFilename(book.title)+'-小说工坊工程备份.json';
+        downloadBlobFile(new Blob([JSON.stringify(book)],{type:'application/json'}),name);
+        setStatus('studioExportStatus','已开始下载 '+name,'ok');
+      }catch(error){setStatus('studioExportStatus','导出失败，'+error.message,'err')}
+    }
+    function setConversionMode(mode){
+      const modes=['forward','reverse','chat','novel','distill','legacy','studio'];
+      state.mode=modes.includes(mode)?mode:'forward';
+      for(const key of modes){
+        const active=state.mode===key,button=$(key+'ModeBtn');
+        $(key+'Workspace').classList.toggle('hidden',!active);
+        button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));
+      }
+      if(state.mode==='reverse')loadCachedUiPackages();
+      if(state.mode==='chat')refreshChatMaterial();
+      if(state.mode==='novel')renderNovelChapters();
+      if(state.mode==='distill')renderDistillGuides();
+      if(state.mode==='legacy')renderLegacyBooks();
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
     function applyRecommendationBudget(entries){const limits={world:12,character:37,story:3};let plotCount=0,plotChars=0;for(const entry of entries){entry.recommended=false;entry.selected=false;if(entry.enabled&&entry.plotCore&&plotCount<48&&plotChars+entry.length<=52000){entry.recommended=true;entry.selected=true;plotCount++;plotChars+=entry.length}}for(const type of Object.keys(limits)){const candidates=entries.filter(entry=>entry.enabled&&!entry.recommended&&!entry.plotCore&&entry.type===type).sort((a,b)=>(b.characterPriority||0)-(a.characterPriority||0)||a.index-b.index).slice(0,limits[type]);for(const entry of candidates){entry.recommended=true;entry.selected=true}}return entries}
     function characterName(comment){const original=safeText(comment),structured=structuredCharacterWords.test(original);let value=original.replace(/^(?:[A-Z0-9]+_)?(?:NPC|CHAR|CHARACTER|COMPANION)[|_]\d+[|_]?/i,'').replace(/^(?:[A-Z0-9]+_)?(?:NPC|CHAR|CHARACTER|COMPANION)[|_]/i,'').replace(/^(?:角色|人物|NPC|情敌)[·：:\s]*/i,'').replace(/^(?:师父|师尊|大师兄|二师兄|三师兄|四师兄|五师兄|六师兄|大师姐|二师姐|三师姐|四师姐|五师姐|六师妹)[·：:\s]+/,'').replace(/(?:的)?(?:人物|角色)?设定(?:[（(][^）)]*[）)])?\s*$/i,'').trim();if(structured)value=value.split(/\s+[-—]\s+/)[0].trim();return normalizeEntityName(value)}
     function characterSectionHeading(line){const value=safeText(line);if(/^#{1,6}\s+\S/.test(value))return value.replace(/^#{1,6}\s+/,'');const bold=value.match(/^\*\*([^*]{2,70})\*\*\s*$/);if(bold)return bold[1];const bracket=value.match(/^【([^】]{2,70})】\s*$/);return bracket&&/(?:设定|人物|角色|NPC)/i.test(bracket[1])?bracket[1]:''}
@@ -1275,6 +1485,22 @@
     function initTheme(){let saved='dark';try{saved=localStorage.getItem('conversionStationTheme')==='light'?'light':'dark'}catch{}applyTheme(saved)}$('themeBtn').onclick=()=>{applyTheme(document.documentElement.dataset.theme==='light'?'dark':'light')};initTheme();
 
     document.querySelectorAll('#forwardWorkspace .step').forEach(step=>step.addEventListener('click',()=>showStage(Number(step.dataset.step))));document.querySelectorAll('#reverseWorkspace [data-reverse-step]').forEach(step=>step.addEventListener('click',()=>showReverseStage(Number(step.dataset.reverseStep))));document.querySelectorAll('#chatWorkspace [data-chat-step]').forEach(step=>step.addEventListener('click',()=>showChatStage(Number(step.dataset.chatStep))));
+    $('studioModeBtn').onclick=()=>setConversionMode('studio');
+    $('studioFile').onchange=event=>{const file=event.target.files?.[0];event.target.value='';importStudioFile(file)};
+    const studioDrop=$('studioDropZone');
+    for(const type of ['dragenter','dragover','dragleave','drop'])studioDrop.addEventListener(type,event=>{
+      event.preventDefault();studioDrop.classList.toggle('drag',type==='dragenter'||type==='dragover');
+      if(type==='drop')importStudioFile(event.dataTransfer.files?.[0]);
+    });
+    $('studioBook').onchange=showStudioBook;$('studioBranch').onchange=showStudioBranch;
+    $('studioVolume').onchange=showStudioVolume;$('studioChapter').onchange=showStudioChapter;
+    $('studioTitle').oninput=$('studioGenre').oninput=()=>{
+      const book=currentStudioBook();book.title=$('studioTitle').value.trim();book.genre=$('studioGenre').value.trim();
+      $('studioBook').selectedOptions[0].textContent=(state.studio.index+1)+' · '+(book.title||'未命名');
+      $('studioDownload').disabled=!book.title;clearStatus('studioExportStatus');
+    };
+    $('studioDownload').onclick=downloadStudioBook;
+    if(location.hash==='#studio')setConversionMode('studio');
     $('forwardModeBtn').onclick=()=>setConversionMode('forward');$('reverseModeBtn').onclick=()=>setConversionMode('reverse');$('chatModeBtn').onclick=()=>setConversionMode('chat');$('novelModeBtn').onclick=()=>setConversionMode('novel');document.querySelectorAll('#novelWorkspace [data-novel-step]').forEach(step=>step.addEventListener('click',()=>showNovelStage(Number(step.dataset.novelStep))));$('reverseOpenSettings').onclick=openSettings;$('reverseGenerate').onclick=runReverseGenerate;$('reverseValidate').onclick=updateReversePreview;$('reverseDownloadJson').onclick=downloadReverseJson;$('reverseCopyJson').onclick=async()=>{try{const output=reverseOutput();await navigator.clipboard.writeText(JSON.stringify(output.target,null,2));setStatus('reverseExportStatus',output.label+' JSON 已复制。','ok')}catch(error){setStatus('reverseExportStatus','复制失败：'+error.message,'err')}};$('reverseDownloadPng').onclick=downloadReversePng;$('reverseFormat').onchange=updateReversePreview;$('reverseAuditEnabled').onchange=updateReversePreview;$('clearUiCache').onclick=clearCachedUiPackages;$('reverseCover').onchange=event=>handleReverseCover(event.target.files?.[0]);$('reverseSelectRecommended').onclick=()=>setReverseSelection('recommended');$('reverseSelectAll').onclick=()=>setReverseSelection('all');$('reverseSelectNone').onclick=()=>setReverseSelection('none');$('reverseEntryFilter').onchange=renderReverseEntries;let reverseEntrySearchTimer;$('reverseEntrySearch').oninput=()=>{clearTimeout(reverseEntrySearchTimer);reverseEntrySearchTimer=setTimeout(renderReverseEntries,120)};$('stopAi').onclick=stopAllAiTasks;
     $('chatCardFile').addEventListener('change',event=>importChatCard(event.target.files?.[0]));const chatDrop=$('chatDropZone');['dragenter','dragover'].forEach(type=>chatDrop.addEventListener(type,event=>{event.preventDefault();chatDrop.classList.add('drag')}));['dragleave','drop'].forEach(type=>chatDrop.addEventListener(type,event=>{event.preventDefault();chatDrop.classList.remove('drag')}));chatDrop.addEventListener('drop',event=>importChatFile(event.dataTransfer.files?.[0]));
     $('userPersonaFile').addEventListener('change',event=>importUserPersona(event.target.files?.[0]));let chatPersonaTextTimer;$('chatPersonaText').addEventListener('input',()=>{clearTimeout(chatPersonaTextTimer);chatPersonaTextTimer=setTimeout(()=>{refreshChatMaterial();if(safeText($('chatPersonaText').value))setStatus('chatPersonaTextStatus','已记录补充人设；AI 将以「'+(buildUserPersona()?.name||'主角')+'」行文。','ok');else clearStatus('chatPersonaTextStatus')},400)});

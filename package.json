@@ -1,6 +1,6 @@
 {
   "name": "conversion-station",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": true,
   "description": "Bidirectional converter for Moyun novel settings and RP-Hub or Tavern character cards, with chat log to novel conversion",
   "scripts": {
